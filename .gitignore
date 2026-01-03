@@ -1,0 +1,7 @@
+.idea
+.xmake
+bin
+build
+cmake-*
+
+
